@@ -1,0 +1,42 @@
+/* La pièce entière */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Les deux boîtes : logo en haut, menu en bas */
+header, nav {
+  max-width: 900px;
+  margin: 0 auto 8px;   /* centré */
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);  /* l'ombre */
+}
+
+header { padding: 20px; }
+header img { width: 100%; }
+
+/* La petite phrase sous le logo */
+header p {
+  margin: 5px 0 0;
+  color: #8b1e4b;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Les liens rangés côte à côte */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 15px 40px;
+}
+
+nav a {
+  color: #a0235a;
+  text-decoration: none;  /* pas de soulignement */
+}
+
+/* Quand la souris passe dessus */
+nav a:hover { text-decoration: underline; }
