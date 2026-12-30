@@ -18,6 +18,12 @@
     <img src="photos/banniere2.jpg" alt="Logo du site" width="100%" height="100">
    
 </header>
+     <nav>
+    <a href="accueil.php">Retour à l'accueil</a>
+    <a href="recherche.php">Recherche</a>
+    <a href="tri.php">Tri</a>
+</nav>
+
 
 
 
@@ -50,11 +56,6 @@ $requete = $connexion->query(
   echo "</table>";
   ?>
 
- <nav>
-    <a href="accueil.php">Retour à l'accueil</a>
-    <a href="recherche.php">Recherche</a>
-    <a href="tri.php">Tri</a>
-</nav>
 
 </body>
 </html>
