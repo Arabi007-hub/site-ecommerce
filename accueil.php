@@ -12,7 +12,7 @@
 <body>
 <header>
 
-    <img src="photos/logo_amazon.jpg" alt="Logo du site" width="100%" height="100">
+    <img src="photos/logo_amazon.jpg" alt="Logo du site" >
     <p> Faites vos achats chez nous!</p>
 </header>
 
