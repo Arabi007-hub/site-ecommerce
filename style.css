@@ -15,7 +15,7 @@ header, nav {
 }
 
 header { padding: 20px; }
-header img { width: 100%; }
+header img { width: 100px; }
 
 /* La petite phrase sous le logo */
 header p {
